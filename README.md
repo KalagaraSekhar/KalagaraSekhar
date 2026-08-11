@@ -16,6 +16,8 @@ Passionate about building scalable software solutions, AI-powered applications, 
 
 ☁️ **AWS Certified Cloud Practitioner**
 
+🤖 Google AI Professional Certificate
+
 💻 Full Stack Developer specializing in React & Spring Boot
 
 🤖 Passionate about Artificial Intelligence & Machine Learning
@@ -206,6 +208,8 @@ A data analytics project focused on understanding investor behavior and investme
 
 🏅 Cisco Introduction to Modern AI
 
+🏅 Google AI Professional Certificate
+
 🏆 Solved **1400+ Coding Problems** on CodeChef
 
 🚀 Team Leader – DevTrails University Hackathon
@@ -264,6 +268,8 @@ To build impactful software solutions that solve real-world problems using Artif
 # 📜 Certifications
 
 🥇 AWS Certified Cloud Practitioner
+
+🤖 Google AI Professional Certificate
 
 📊 Cisco Data Analytics Essentials
 

@@ -1,4 +1,5 @@
 # 👋 Hi, I'm Kalagara Purna Venkata Sekhar
+---
 
 \<h3 align="center">AI Engineer | Agentic AI Developer | Full-Stack Engineer | Data Science Enthusiast\</h3>
 

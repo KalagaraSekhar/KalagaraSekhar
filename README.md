@@ -1,10 +1,19 @@
-# 👋 Hi, I'm Purna Venkata Sekhar Kalagara
+# 👋 Hi, I'm Kalagara Purna Venkata Sekhar
 
 \<h3 align="center">AI Engineer | Agentic AI Developer | Full-Stack Engineer | Data Science Enthusiast\</h3>
 
-\<p align="center">   Building intelligent AI systems, scalable software applications, and practical engineering solutions. \</p>
+\<p align="center">
+&#x20; Building intelligent AI systems, scalable software applications, and practical engineering solutions.
+\</p>
 
-\<p align="center">   \<a href="[https://github.com/KalagaraSekhar](https://github.com/KalagaraSekhar)">     \<img src="[https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/venkata-raman-kalagara-240916418/](https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/KalagaraSekhar](https://github.com/KalagaraSekhar)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/](https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -14,11 +23,11 @@ I am a Computer Science and Engineering undergraduate at **KL University**, spec
 
 I enjoy transforming complex problems into practical engineering solutions by combining intelligent AI systems, modern software architectures, and scalable backend technologies.
 
-My development experience includes building AI-powered applications, autonomous agent workflows, retrieval-augmented generation systems, distributed microservices, and full-stack platforms.
+My development experience includes building AI-powered applications, autonomous agent workflows, Retrieval-Augmented Generation (RAG) systems, distributed microservices, and full-stack platforms.
 
 I am particularly interested in engineering intelligent systems that go beyond traditional applications through autonomous execution, tool integration, persistent memory, and real-world problem-solving.
 
-**My core interests:**
+**Core Interests:**
 
 - Agentic AI and Autonomous AI Systems
 - Large Language Models (LLMs) and Generative AI
@@ -39,16 +48,17 @@ An agentic developer platform focused on intelligent engineering workflows, mult
 
 **Key Engineering Areas:**
 
-- Multi-agent engineering workflows.
-- Retrieval-Augmented Generation (RAG).
-- Intelligent patch proposals and code workflows.
-- API-driven architecture.
-- PostgreSQL database integration.
-- Database migrations using Alembic.
-- Local sandbox execution and testing.
-- Automated testing and engineering reliability.
+- Multi-agent engineering workflows
+- Retrieval-Augmented Generation (RAG)
+- Intelligent patch proposals and code workflows
+- API-driven architecture
+- PostgreSQL database integration
+- Database migrations using Alembic
+- Local sandbox execution and testing
+- Automated testing and engineering reliability
 
 **Technology Stack:**
+
 `Python` `Agentic AI` `RAG` `PostgreSQL` `Alembic` `REST APIs` `Docker`
 
 ### 2. Agentic Study Buddy — AI-Powered Intelligent Learning Assistant
@@ -57,14 +67,15 @@ An AI-powered study assistant designed to provide intelligent learning support t
 
 **Key Features:**
 
-- AI-powered conversational learning.
-- Agent-based tool execution.
-- Persistent AI memory.
-- Intelligent task assistance.
-- LLM integration using NVIDIA Nemotron.
-- Web-based user experience.
+- AI-powered conversational learning
+- Agent-based tool execution
+- Persistent AI memory
+- Intelligent task assistance
+- LLM integration using NVIDIA Nemotron
+- Web-based user experience
 
 **Technology Stack:**
+
 `Python` `NVIDIA Nemotron` `NeMo Fabric` `Agentic AI` `React` `Vercel` `Railway`
 
 ### 3. BidVelocity — Real-Time Distributed Bidding & Auction Engine
@@ -81,6 +92,7 @@ A microservices-based auction platform designed to support time-bound auctions, 
 - Eureka Service Discovery
 
 **Technology Stack:**
+
 `Java 21` `Spring Boot` `Microservices` `Maven` `MySQL` `REST APIs`
 
 ### 4. DeliverSure — AI-Enabled Insurance Platform
@@ -89,13 +101,14 @@ An intelligent insurance platform concept designed for gig workers and delivery 
 
 **Key Features:**
 
-- AI-based risk prediction.
-- Dynamic premium calculation.
-- Weather-based disruption insights.
-- Claims management.
-- Secure authentication.
+- AI-based risk prediction
+- Dynamic premium calculation
+- Weather-based disruption insights
+- Claims management
+- Secure authentication
 
 **Technology Stack:**
+
 `React` `Spring Boot` `Machine Learning` `MySQL` `Firebase` `AWS`
 
 **Achievement:** Selected for Round 2 of the DevTrails University Hackathon 2026 with Team Tech Titans.
@@ -106,13 +119,14 @@ A full-stack sustainability learning platform designed to encourage environmenta
 
 **Key Features:**
 
-- Interactive learning modules.
-- Sustainability quizzes and challenges.
-- Carbon footprint tracking.
-- User progress dashboard.
-- Gamified learning experience.
+- Interactive learning modules
+- Sustainability quizzes and challenges
+- Carbon footprint tracking
+- User progress dashboard
+- Gamified learning experience
 
 **Technology Stack:**
+
 `React.js` `Spring Boot` `MySQL` `Amazon RDS` `Firebase`
 
 ### 6. Academia–Industry Collaboration Portal
@@ -120,6 +134,7 @@ A full-stack sustainability learning platform designed to encourage environmenta
 A solution developed for Smart India Hackathon 2026, focused on improving collaboration between academic institutions and industries.
 
 **Objective:**
+
 Build a platform that facilitates collaboration, communication, and opportunities between academia and industry.
 
 **Achievement:** Advanced to the external round of Smart India Hackathon 2026.
@@ -152,9 +167,7 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" /> \</p>
 
 - HTML5
 - CSS3
@@ -165,7 +178,9 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,spring,python,fastapi](https://skillicons.dev/icons?i=java,spring,python,fastapi)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,fastapi](https://skillicons.dev/icons?i=java,spring,python,fastapi)" />
+\</p>
 
 - Java
 - Spring Boot
@@ -176,7 +191,9 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" />
+\</p>
 
 - MySQL
 - PostgreSQL
@@ -230,7 +247,7 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 Bachelor of Technology (B.Tech)
 
 - Major: Computer Science and Engineering
-- Specialization: Data Science and Big Data Analytics
+- Specialization: **Data Science and Big Data Analytics**
 
 ---
 
@@ -253,7 +270,7 @@ Bachelor of Technology (B.Tech)
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=KalagaraSekhar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=KalagaraSekhar\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=KalagaraSekhar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KalagaraSekhar\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
 &#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KalagaraSekhar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KalagaraSekhar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
 
@@ -274,7 +291,7 @@ Bachelor of Technology (B.Tech)
 &#x20; \<img src="[https://img.shields.io/badge/LeetCode-Contest%20Participant-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Contest%20Participant-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
 \</p>
 
-Focused on:
+**Focus Areas:**
 
 - Data Structures and Algorithms
 - Problem Solving
@@ -317,11 +334,8 @@ I am always interested in connecting with developers, AI researchers, engineerin
 &#x20; \<a href="[https://github.com/KalagaraSekhar](https://github.com/KalagaraSekhar)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/venkata-raman-kalagara-240916418/](https://www.linkedin.com/in/venkata-raman-kalagara-240916418/)">
+&#x20; \<a href="[https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/](https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://rmnx-portfolio.vercel.app/](https://rmnx-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
 &#x20; \</a>
 \</p>
 

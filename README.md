@@ -48,6 +48,13 @@ My primary areas of interest include:
   </a>
 </p>
 
+<p>
+  <a href="https://github.com/KalagaraSekhar/Inginitron">
+    <img src="https://img.shields.io/badge/GITHUB-SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+
 **INGINITRON** is an AI-powered agentic engineering platform designed to support intelligent software development workflows through multi-agent orchestration, contextual retrieval, code assistance, and controlled execution.
 
 The platform focuses on bringing autonomous AI capabilities into the software engineering lifecycle, with particular emphasis on structured execution, code analysis, and reliable engineering workflows.
@@ -83,11 +90,9 @@ The platform focuses on bringing autonomous AI capabilities into the software en
 ### 02. Agentic Study Buddy — Autonomous AI Learning Assistant
 
 <p>
-  <a href="agentic-study-buddy-frontend.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE%20APPLICATION-Visit%20INGINITRON-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://agentic-study-buddy-frontend.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20APPLICATION-Visit%20Study%20Buddy-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-</p>
-<p>
   <a href="https://github.com/KalagaraSekhar/agentic-study-buddy">
     <img src="https://img.shields.io/badge/GITHUB-SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -119,7 +124,9 @@ The project explores how agentic AI architectures can transform conventional lea
 **AI Infrastructure:** NVIDIA API and Nemotron
 
 **Deployment:** Vercel and Railway
-**Live Application:** [Agentic Study Buddy](agentic-study-buddy-frontend.vercel.app)
+
+**Live Application:** [Agentic Study Buddy](https://agentic-study-buddy-frontend.vercel.app/)
+
 **Source Code:** [GitHub Repository](https://github.com/KalagaraSekhar/agentic-study-buddy)
 
 ---
@@ -188,6 +195,37 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 **Objective:** Facilitate communication, collaboration, and opportunity sharing between academia and industry.
 
 **Achievement:** Advanced to the external round of Smart India Hackathon 2026.
+
+---
+
+---
+
+## SELECTED GITHUB REPOSITORIES
+
+A curated collection of my engineering projects, AI applications, software development work, and technical problem-solving repositories.
+
+### Featured Engineering Projects
+
+| Repository | Description | Domain |
+|---|---|---|
+| [INGINITRON](https://github.com/KalagaraSekhar/Inginitron) | Agentic engineering platform | Agentic AI |
+| [Agentic Study Buddy](https://github.com/KalagaraSekhar/agentic-study-buddy) | NVIDIA Nemotron-powered AI learning assistant | Generative AI |
+| [BidVelocity Marketplace](https://github.com/KalagaraSekhar/Bidvelocity-Marketplace) | Distributed bidding and auction engine | Microservices |
+| [DeliverSure Insurtech](https://github.com/KalagaraSekhar/Deliversure-insurtech) | AI-enabled insurance platform | AI / Full Stack |
+| [EcoLearn](https://github.com/KalagaraSekhar/ecolearn) | Gamified sustainability learning platform | Full Stack |
+
+### Technical Development
+
+| Repository | Description | Domain |
+|---|---|---|
+| [DSA Mastery](https://github.com/KalagaraSekhar/DSA-Mastery) | Data Structures and Algorithms solutions | Problem Solving |
+| [SQL Learning](https://github.com/KalagaraSekhar/SQL-Learning) | SQL learning and query practice | Database Engineering |
+
+<p align="center">
+  <a href="https://github.com/KalagaraSekhar?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -293,13 +331,14 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 
 ## CERTIFICATIONS AND PROFESSIONAL CREDENTIALS
 
-| Certification | Issuing Organization |
-|---|---|
-| AWS Certified Cloud Practitioner | <img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="24" alt="AWS"/> **Amazon Web Services** |
-| Oracle Agentic AI Foundations Associate | <img src="https://cdn.simpleicons.org/oracle/F80000" height="24" alt="Oracle"/> **Oracle** |
-| Google AI Professional Certificate | <img src="https://cdn.simpleicons.org/google/4285F4" height="24" alt="Google"/> **Google** / <img src="https://cdn.simpleicons.org/coursera/0056D2" height="24" alt="Coursera"/> **Coursera** |
-| Siemens Data Science Master Virtual Internship | <img src="https://cdn.simpleicons.org/siemens/009999" height="24" alt="Siemens"/> **Siemens** |
+\<p align="center">   \<a href="[https://aws.amazon.com/certification/](https://aws.amazon.com/certification/)">     \<img src="[https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />   \</a>   \<a href="[https://education.oracle.com/](https://education.oracle.com/)">     \<img src="[https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)" />   \</a>   \<a href="[https://grow.google/](https://grow.google/)">     \<img src="[https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" />   \</a>   \<a href="[https://www.coursera.org/](https://www.coursera.org/)">     \<img src="[https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge\&logo=coursera\&logoColor=white)" />   \</a>   \<a href="[https://www.siemens.com/](https://www.siemens.com/)">     \<img src="[https://img.shields.io/badge/Siemens-009999?style=for-the-badge&logo=siemens&logoColor=white](https://img.shields.io/badge/Siemens-009999?style=for-the-badge\&logo=siemens\&logoColor=white)" />   \</a> \</p>
 
+| Certification                                  | Issuing Organization |
+| ---------------------------------------------- | -------------------- |
+| AWS Certified Cloud Practitioner               | Amazon Web Services  |
+| Oracle Agentic AI Foundations Associate        | Oracle               |
+| Google AI Professional Certificate             | Google / Coursera    |
+| Siemens Data Science Master Virtual Internship | Siemens              |
 
 
 **Verified Credential**

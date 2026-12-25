@@ -1,89 +1,131 @@
-# 👋 Hi, I'm Kalagara Purna Venkata Sekhar
+# Kalagara Purna Venkata Sekhar
+
+<h3 align="center">AI Engineer | Agentic AI Developer | Software Engineer</h3>
+
+<p align="center">
+  Designing intelligent systems, engineering autonomous AI agents, and building scalable software solutions.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KalagaraSekhar">
+    <img src="https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
 ---
 
-\<h3 align="center">AI Engineer | Agentic AI Developer | Full-Stack Engineer | Data Science Enthusiast\</h3>
+## PROFESSIONAL PROFILE
 
-\<p align="center">
-&#x20; Building intelligent AI systems, scalable software applications, and practical engineering solutions.
-\</p>
+I am a Computer Science and Engineering undergraduate at **KL University**, specializing in **Data Science and Big Data Analytics**, with a strong interest in Artificial Intelligence, Agentic AI, backend engineering, and distributed systems.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/KalagaraSekhar](https://github.com/KalagaraSekhar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KalagaraSekhar-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/](https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+My engineering focus is on designing and developing intelligent applications that combine Large Language Models, autonomous agent workflows, Retrieval-Augmented Generation (RAG), persistent memory, and scalable software architectures.
 
----
+I enjoy taking ideas from concept to production by working across the entire engineering lifecycle, including system architecture, backend development, database design, AI integration, testing, and cloud deployment.
 
-## 🚀 Professional Overview
+My primary areas of interest include:
 
-I am a Computer Science and Engineering undergraduate at **KL University**, specializing in **Data Science and Big Data Analytics**, with a strong focus on Artificial Intelligence, Agentic AI, Full-Stack Engineering, and Cloud-Native Application Development.
-
-I enjoy transforming complex problems into practical engineering solutions by combining intelligent AI systems, modern software architectures, and scalable backend technologies.
-
-My development experience includes building AI-powered applications, autonomous agent workflows, Retrieval-Augmented Generation (RAG) systems, distributed microservices, and full-stack platforms.
-
-I am particularly interested in engineering intelligent systems that go beyond traditional applications through autonomous execution, tool integration, persistent memory, and real-world problem-solving.
-
-**Core Interests:**
-
-- Agentic AI and Autonomous AI Systems
-- Large Language Models (LLMs) and Generative AI
-- AI Engineering and Forward Deployed Engineering
+- Agentic AI and Autonomous Multi-Agent Systems
+- AI Engineering and LLM Application Development
 - Retrieval-Augmented Generation (RAG)
-- Data Science and Machine Learning
+- AI-Powered Developer Tools
 - Full-Stack and Backend Engineering
 - Distributed Systems and Microservices
-- Cloud Computing and System Design
+- Cloud-Native Application Development
+- Data Science and Machine Learning
 
 ---
 
-## 💻 Featured Projects
+## FLAGSHIP ENGINEERING PROJECTS
 
-### 1. INGINITRON — Agentic Developer Engineering Platform
+### 01. INGINITRON — Agentic Engineering Platform
 
-An agentic developer platform focused on intelligent engineering workflows, multi-agent capabilities, code assistance, and controlled development execution.
+<p>
+  <a href="https://inginitron-frontend.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20APPLICATION-Visit%20INGINITRON-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-**Key Engineering Areas:**
+**INGINITRON** is an AI-powered agentic engineering platform designed to support intelligent software development workflows through multi-agent orchestration, contextual retrieval, code assistance, and controlled execution.
 
-- Multi-agent engineering workflows
-- Retrieval-Augmented Generation (RAG)
-- Intelligent patch proposals and code workflows
-- API-driven architecture
-- PostgreSQL database integration
-- Database migrations using Alembic
-- Local sandbox execution and testing
-- Automated testing and engineering reliability
+The platform focuses on bringing autonomous AI capabilities into the software engineering lifecycle, with particular emphasis on structured execution, code analysis, and reliable engineering workflows.
 
-**Technology Stack:**
+**Core Engineering Capabilities**
 
-`Python` `Agentic AI` `RAG` `PostgreSQL` `Alembic` `REST APIs` `Docker`
+- Multi-agent architecture for intelligent engineering workflows.
+- Retrieval-Augmented Generation (RAG) for contextual information retrieval.
+- Intelligent patch proposal generation and code modification workflows.
+- Structured API architecture for agent and application communication.
+- PostgreSQL integration for persistent application data.
+- Database versioning and schema management using Alembic.
+- Controlled local sandbox execution for development and testing.
+- Automated test coverage and engineering reliability.
+- Modular backend architecture designed for extensibility.
 
-### 2. Agentic Study Buddy — AI-Powered Intelligent Learning Assistant
+**Technology Stack**
 
-An AI-powered study assistant designed to provide intelligent learning support through autonomous agent workflows, tool integration, and persistent memory.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,postgres,docker,fastapi,git,github" />
+</p>
 
-**Key Features:**
+`Python` `Agentic AI` `Multi-Agent Systems` `RAG` `PostgreSQL` `Alembic` `REST APIs` `Docker` `Pytest`
 
-- AI-powered conversational learning
-- Agent-based tool execution
-- Persistent AI memory
-- Intelligent task assistance
-- LLM integration using NVIDIA Nemotron
-- Web-based user experience
+**Deployment:** Vercel
 
-**Technology Stack:**
+**Engineering Focus:** Agent orchestration, AI-assisted development, RAG pipelines, backend architecture, sandboxing, and software reliability.
 
-`Python` `NVIDIA Nemotron` `NeMo Fabric` `Agentic AI` `React` `Vercel` `Railway`
+**Live Application:** [inginitron-frontend.vercel.app](https://inginitron-frontend.vercel.app/)
 
-### 3. BidVelocity — Real-Time Distributed Bidding & Auction Engine
+---
 
-A microservices-based auction platform designed to support time-bound auctions, real-time bid processing, and payment workflows.
+### 02. Agentic Study Buddy — Autonomous AI Learning Assistant
 
-**Microservices Architecture:**
+<p>
+  <a href="https://github.com/KalagaraSekhar/agentic-study-buddy">
+    <img src="https://img.shields.io/badge/GITHUB-SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+**Agentic Study Buddy** is an AI-powered learning assistant designed to deliver intelligent educational support through autonomous agent execution, tool integration, and persistent conversational memory.
+
+The project explores how agentic AI architectures can transform conventional learning applications into intelligent systems capable of understanding requests, executing tasks, and maintaining contextual information across interactions.
+
+**Core Engineering Capabilities**
+
+- AI-powered conversational learning assistant.
+- Autonomous agent workflows and tool execution.
+- Persistent memory for maintaining conversational context.
+- Integration with NVIDIA Nemotron models.
+- NeMo Fabric-based agent development.
+- Intelligent task assistance and response generation.
+- Full-stack web application architecture.
+- Cloud-based frontend and backend deployment.
+
+**Technology Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,react,vite,fastapi,firebase,vercel,github" />
+</p>
+
+`Python` `NVIDIA Nemotron` `NeMo Fabric` `Agentic AI` `LLMs` `Persistent Memory` `React.js` `Vercel` `Railway`
+
+**AI Infrastructure:** NVIDIA API and Nemotron
+
+**Deployment:** Vercel and Railway
+
+**Source Code:** [GitHub Repository](https://github.com/KalagaraSekhar/agentic-study-buddy)
+
+---
+
+## ADDITIONAL ENGINEERING PROJECTS
+
+### BidVelocity — Real-Time Distributed Bidding and Auction Engine
+
+A distributed auction platform designed to handle time-bound listings, bid processing, and payment workflows through independent microservices.
+
+**Architecture and Components**
 
 - Auction Service
 - Bidding Service
@@ -92,61 +134,65 @@ A microservices-based auction platform designed to support time-bound auctions, 
 - API Gateway
 - Eureka Service Discovery
 
-**Technology Stack:**
+**Technology Stack**
 
-`Java 21` `Spring Boot` `Microservices` `Maven` `MySQL` `REST APIs`
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,maven,docker" />
+</p>
 
-### 4. DeliverSure — AI-Enabled Insurance Platform
+`Java 21` `Spring Boot` `Microservices` `MySQL` `Maven` `REST APIs`
 
-An intelligent insurance platform concept designed for gig workers and delivery partners, focusing on risk prediction and streamlined insurance workflows.
+### DeliverSure — Intelligent Insurance Platform
 
-**Key Features:**
+An AI-enabled insurance platform concept developed for gig workers and delivery partners, focusing on risk assessment and streamlined insurance workflows.
 
-- AI-based risk prediction
-- Dynamic premium calculation
-- Weather-based disruption insights
-- Claims management
-- Secure authentication
+**Key Capabilities**
 
-**Technology Stack:**
+- AI-based risk prediction.
+- Dynamic premium calculation.
+- Weather-based disruption insights.
+- Claims management.
+- Secure authentication.
 
-`React` `Spring Boot` `Machine Learning` `MySQL` `Firebase` `AWS`
+**Technology Stack**
 
-**Achievement:** Selected for Round 2 of the DevTrails University Hackathon 2026 with Team Tech Titans.
+`React.js` `Spring Boot` `Machine Learning` `MySQL` `Firebase` `AWS`
 
-### 5. EcoLearn — Gamified Sustainability Learning Platform
+**Achievement:** Selected for Round 2 of DevTrails University Hackathon 2026 with Team Tech Titans.
 
-A full-stack sustainability learning platform designed to encourage environmentally responsible behavior through interactive educational experiences.
+### EcoLearn — Gamified Sustainability Learning Platform
 
-**Key Features:**
+A full-stack educational platform designed to promote environmental awareness through interactive learning experiences and gamified sustainability challenges.
 
-- Interactive learning modules
-- Sustainability quizzes and challenges
-- Carbon footprint tracking
-- User progress dashboard
-- Gamified learning experience
+**Key Capabilities**
 
-**Technology Stack:**
+- Interactive learning modules.
+- Sustainability quizzes and challenges.
+- Carbon footprint tracking.
+- User progress management.
+- Gamified educational experience.
+
+**Technology Stack**
 
 `React.js` `Spring Boot` `MySQL` `Amazon RDS` `Firebase`
 
-### 6. Academia–Industry Collaboration Portal
+### Academia–Industry Collaboration Portal
 
-A solution developed for Smart India Hackathon 2026, focused on improving collaboration between academic institutions and industries.
+A platform concept developed for Smart India Hackathon 2026 to strengthen collaboration between academic institutions and industries.
 
-**Objective:**
-
-Build a platform that facilitates collaboration, communication, and opportunities between academia and industry.
+**Objective:** Facilitate communication, collaboration, and opportunity sharing between academia and industry.
 
 **Achievement:** Advanced to the external round of Smart India Hackathon 2026.
 
 ---
 
-## 🛠️ Technical Skills
+## TECHNICAL SKILLS
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,mysql](https://skillicons.dev/icons?i=c,cpp,java,python,mysql)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,mysql" />
+</p>
 
 - C
 - C++
@@ -154,72 +200,87 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 - Python
 - SQL
 
-### Artificial Intelligence & Data Science
+### Artificial Intelligence and Data Science
 
-- Agentic AI
+- Agentic AI and Autonomous Agents
+- Multi-Agent Systems
 - Generative AI
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - AI Agent Workflows
-- Machine Learning Fundamentals
-- Data Analytics
 - Prompt Engineering
 - Tool Calling and AI Integrations
+- Machine Learning Fundamentals
+- Data Analytics
 
-### Frontend Development
+### Frontend Engineering
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" />
+</p>
 
-- HTML5
-- CSS3
+- HTML5 and CSS3
 - JavaScript
 - React.js
 - Tailwind CSS
 - Vite
+- Responsive Web Development
 
-### Backend Development
+### Backend Engineering
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,fastapi](https://skillicons.dev/icons?i=java,spring,python,fastapi)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi" />
+</p>
 
-- Java
-- Spring Boot
+- Java and Spring Boot
 - Python
 - REST API Development
 - Microservices Architecture
 - Backend System Design
+- API Integration
+- Authentication and Authorization
 
-### Databases
+### Databases and Data Management
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase](https://skillicons.dev/icons?i=mysql,postgres,firebase)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase" />
+</p>
 
 - MySQL
 - PostgreSQL
 - Amazon RDS
 - Firebase Firestore
+- Relational Database Design
+- SQL Query Optimization
+- Database Migrations
+- Data Modeling
 
-### Cloud, DevOps & Deployment
+### Cloud, DevOps and Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,vercel,git,github,linux](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,vercel,git,github,linux)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,vercel,git,github,linux" />
+</p>
 
 - Amazon Web Services (AWS)
 - Docker
 - Kubernetes
 - Jenkins
-- Git and GitHub
 - Vercel
 - Railway
+- Git and GitHub
 - Linux
+- Cloud Application Deployment
+- CI/CD Fundamentals
 
-### Development Tools
+### Development and Engineering Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,figma,postman,maven" />
+</p>
 
 - Visual Studio Code
-- IntelliJ IDEA / Eclipse
+- IntelliJ IDEA
+- Eclipse
 - Maven
 - Postman
 - Figma
@@ -227,123 +288,118 @@ Build a platform that facilitates collaboration, communication, and opportunitie
 
 ---
 
-## 🏆 Achievements & Recognition
+## CERTIFICATIONS AND PROFESSIONAL CREDENTIALS
 
-- 🥇 Solved **1,600+ coding problems on CodeChef**.
-- 🚀 Advanced to the **External Round of Smart India Hackathon 2026**.
-- 🏅 Selected for **Round 2 of DevTrails University Hackathon 2026**.
-- 🤖 Completed the **Oracle Agentic AI Foundations Associate** learning path and earned the certificate and badge.
-- ☁️ Earned the **AWS Certified Cloud Practitioner** certification.
-- 🧠 Completed the Google AI Professional Certificate.
-- 📊 Earned Cisco learning credentials in Data Analytics Essentials and Introduction to Modern AI.
-- 💻 Participated in LeetCode Weekly Contests.
-- 🚀 Shortlisted for the Flipkart GRID coding challenge.
+| Certification | Issuing Organization |
+|---|---|
+| AWS Certified Cloud Practitioner | Amazon Web Services |
+| Oracle Agentic AI Foundations Associate | Oracle |
+| Google AI Professional Certificate | Google / Coursera |
+| Data Analytics Essentials | Cisco Networking Academy |
+| Introduction to Modern AI | Cisco Networking Academy |
+
+**Verified Credential**
+
+[Verify AWS Certified Cloud Practitioner Credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/996f52b4d83948079aba33cb0059a60d)
 
 ---
 
-## 🎓 Education
+## ACHIEVEMENTS AND RECOGNITION
+
+- **1,600+ Coding Problems:** Solved on CodeChef, demonstrating consistent competitive programming practice.
+- **Smart India Hackathon 2026:** Advanced to the external round with an academia–industry collaboration solution.
+- **DevTrails University Hackathon 2026:** Selected for Round 2 with Team Tech Titans.
+- **Oracle Agentic AI:** Completed all seven learning modules and earned the Oracle Agentic AI Foundations Associate certificate and badge.
+- **Google AI Professional Certificate:** Completed professional AI learning coursework.
+- **Cisco Networking Academy:** Earned credentials in Data Analytics Essentials and Introduction to Modern AI.
+- **Flipkart GRID:** Shortlisted for the coding challenge.
+- **LeetCode:** Participated in Weekly Coding Contests.
+
+---
+
+## EDUCATION
 
 **KL University**
 
-Bachelor of Technology (B.Tech)
+Bachelor of Technology — Computer Science and Engineering
 
-- Major: Computer Science and Engineering
-- Specialization: **Data Science and Big Data Analytics**
-
----
-
-## 📜 Certifications
-
-| Certification                           | Issuing Organization |
-| --------------------------------------- | -------------------- |
-| AWS Certified Cloud Practitioner        | Amazon Web Services  |
-| Oracle Agentic AI Foundations Associate | Oracle               |
-| Google AI Professional Certificate      | Google / Coursera    |
-| Data Analytics Essentials               | Cisco                |
-| Introduction to Modern AI               | Cisco                |
-
-**AWS Credential Verification:**
-
-[Verify AWS Certification](https://cp.certmetrics.com/amazon/en/public/verify/credential/996f52b4d83948079aba33cb0059a60d)
+**Specialization:** Data Science and Big Data Analytics
 
 ---
 
-## 📊 GitHub Statistics
+## COMPETITIVE PROGRAMMING
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=KalagaraSekhar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KalagaraSekhar\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KalagaraSekhar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KalagaraSekhar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p>
+  <a href="https://www.codechef.com/">
+    <img src="https://img.shields.io/badge/CodeChef-1600%2B%20Problems-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/">
+    <img src="https://img.shields.io/badge/LeetCode-Contest%20Participant-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=KalagaraSekhar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=KalagaraSekhar\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=KalagaraSekhar&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=KalagaraSekhar\&theme=tokyo-night\&hide_border=true)" />
-\</p>
-
----
-
-## 👨‍💻 Competitive Programming
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/CodeChef-1600%2B%20Problems-5B4638?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-1600%2B%20Problems-5B4638?style=for-the-badge\&logo=codechef)" />
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Contest%20Participant-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Contest%20Participant-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-\</p>
-
-**Focus Areas:**
+**Problem-Solving Focus**
 
 - Data Structures and Algorithms
-- Problem Solving
+- Algorithm Design and Optimization
 - Competitive Programming
-- Algorithm Optimization
-- Logical Thinking
+- Logical Reasoning
+- SQL Problem Solving
 
 ---
 
-## 🎯 Current Learning & Career Focus
+## GITHUB ANALYTICS
 
-I am continuously developing my skills in:
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KalagaraSekhar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KalagaraSekhar&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KalagaraSekhar&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KalagaraSekhar&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## CURRENT ENGINEERING FOCUS
+
+Continuously exploring and developing expertise in:
 
 - Advanced Agentic AI Architectures
-- Multi-Agent Systems
+- Autonomous Multi-Agent Orchestration
 - LLM Application Engineering
-- RAG and Intelligent Retrieval Systems
-- AI-Powered Developer Tools
-- Distributed Systems
-- Cloud-Native Architecture
-- Advanced Data Science and Machine Learning
-- System Design and Backend Scalability
+- Advanced RAG Systems
+- AI-Powered Developer Infrastructure
+- Distributed Systems and Scalability
+- Cloud-Native Backend Architecture
+- Machine Learning and Data Science
+- System Design and Production Engineering
 
-**Career Interests:**
+**Career Interests**
 
-- AI Engineer
-- Agentic AI Engineer
-- Forward Deployed Engineer
-- Machine Learning Engineer
-- Software Development Engineer
-- Backend Engineer
+AI Engineer | Agentic AI Engineer | Forward Deployed Engineer | Machine Learning Engineer | Software Development Engineer | Backend Engineer
 
 ---
 
-## 🤝 Let's Connect
+## PROFESSIONAL NETWORK
 
-I am always interested in connecting with developers, AI researchers, engineering teams, and innovators working on impactful technology.
+I am interested in collaborating with engineering teams, AI researchers, developers, and technology communities working on intelligent applications, autonomous systems, and impactful software solutions.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/KalagaraSekhar](https://github.com/KalagaraSekhar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/](https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/KalagaraSekhar">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/purna-venkata-sekhar-kalagara-099885348/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
----
+<h3 align="center">Engineering Intelligent Systems. Building Autonomous Solutions. Creating Real-World Impact.</h3>
 
-\<h3 align="center">Building Intelligent Systems. Solving Real-World Problems. Engineering the Future.\</h3>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+<p align="center">
+  <i>Thank you for visiting my GitHub profile.</i>
+</p>

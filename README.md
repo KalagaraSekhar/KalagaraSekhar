@@ -258,13 +258,12 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 ### Cloud, DevOps and Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,vercel,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,git,github,linux" />
 </p>
 
 - Amazon Web Services (AWS)
 - Docker
 - Kubernetes
-- Jenkins
 - Vercel
 - Railway
 - Git and GitHub
@@ -275,11 +274,10 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 ### Development and Engineering Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,figma,postman,maven" />
+  <img src="https://skillicons.dev/icons?i=vscode,eclipse,figma,postman,maven" />
 </p>
 
 - Visual Studio Code
-- IntelliJ IDEA
 - Eclipse
 - Maven
 - Postman
@@ -295,12 +293,15 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 | AWS Certified Cloud Practitioner | Amazon Web Services |
 | Oracle Agentic AI Foundations Associate | Oracle |
 | Google AI Professional Certificate | Google / Coursera |
-| Data Analytics Essentials | Cisco Networking Academy |
-| Introduction to Modern AI | Cisco Networking Academy |
+| Siemens Data Science Master Virtual Internship | Siemens |
+
 
 **Verified Credential**
 
 [Verify AWS Certified Cloud Practitioner Credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/996f52b4d83948079aba33cb0059a60d)
+[Verify Oracle Agentic AI Foundations Associate Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1BA75A05621502AD8EE61F96746E9550CD0C0F6FDC713EA2518C20D043335741)
+[Verify Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/K0OUQNG4H2AK)
+[Verify Siemens Data Science Master Virtual Internship](https://certificate.eduskillsfoundation.org/verify/4130a92a98e98c3cc66d/4130a92a98e98c3cc66d)
 
 ---
 

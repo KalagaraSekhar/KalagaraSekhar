@@ -83,6 +83,11 @@ The platform focuses on bringing autonomous AI capabilities into the software en
 ### 02. Agentic Study Buddy — Autonomous AI Learning Assistant
 
 <p>
+  <a href="agentic-study-buddy-frontend.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE%20APPLICATION-Visit%20INGINITRON-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+<p>
   <a href="https://github.com/KalagaraSekhar/agentic-study-buddy">
     <img src="https://img.shields.io/badge/GITHUB-SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -114,7 +119,7 @@ The project explores how agentic AI architectures can transform conventional lea
 **AI Infrastructure:** NVIDIA API and Nemotron
 
 **Deployment:** Vercel and Railway
-
+**Live Application:** [Agentic Study Buddy](agentic-study-buddy-frontend.vercel.app)
 **Source Code:** [GitHub Repository](https://github.com/KalagaraSekhar/agentic-study-buddy)
 
 ---
@@ -290,17 +295,18 @@ A platform concept developed for Smart India Hackathon 2026 to strengthen collab
 
 | Certification | Issuing Organization |
 |---|---|
-| AWS Certified Cloud Practitioner | Amazon Web Services |
-| Oracle Agentic AI Foundations Associate | Oracle |
-| Google AI Professional Certificate | Google / Coursera |
-| Siemens Data Science Master Virtual Internship | Siemens |
+| AWS Certified Cloud Practitioner | <img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="24" alt="AWS"/> **Amazon Web Services** |
+| Oracle Agentic AI Foundations Associate | <img src="https://cdn.simpleicons.org/oracle/F80000" height="24" alt="Oracle"/> **Oracle** |
+| Google AI Professional Certificate | <img src="https://cdn.simpleicons.org/google/4285F4" height="24" alt="Google"/> **Google** / <img src="https://cdn.simpleicons.org/coursera/0056D2" height="24" alt="Coursera"/> **Coursera** |
+| Siemens Data Science Master Virtual Internship | <img src="https://cdn.simpleicons.org/siemens/009999" height="24" alt="Siemens"/> **Siemens** |
+
 
 
 **Verified Credential**
 
-[Verify AWS Certified Cloud Practitioner Credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/996f52b4d83948079aba33cb0059a60d)
-[Verify Oracle Agentic AI Foundations Associate Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1BA75A05621502AD8EE61F96746E9550CD0C0F6FDC713EA2518C20D043335741)
-[Verify Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/K0OUQNG4H2AK)
+[Verify AWS Certified Cloud Practitioner Credential](https://cp.certmetrics.com/amazon/en/public/verify/credential/996f52b4d83948079aba33cb0059a60d),
+[Verify Oracle Agentic AI Foundations Associate Credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1BA75A05621502AD8EE61F96746E9550CD0C0F6FDC713EA2518C20D043335741),
+[Verify Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/K0OUQNG4H2AK),
 [Verify Siemens Data Science Master Virtual Internship](https://certificate.eduskillsfoundation.org/verify/4130a92a98e98c3cc66d/4130a92a98e98c3cc66d)
 
 ---
